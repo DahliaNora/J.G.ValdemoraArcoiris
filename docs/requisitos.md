@@ -22,3 +22,10 @@
 | RF-10 | Reiniciar credenciales de usuario | Administrador | M |
 
 ## 3. Requisitos no funcionales
+| ID | Tipo | Requisito medible | ¿Cómo lo compruebo? |
+|----|---------------------|-----|-----------|
+| RNF-01 | Accesibilidad | Es una página totalmente compatible con lectores de pantallas. | Usando un lector de pantalla |
+| RNF-02 | Responsive | La página se adapta a teléfonos, tablets y ordenadores de diferentes resoluciones. | Modo dispositivo de las DevTools |
+| RNF-03 | Seguridad | No se puede acceder a los datos de un usuario anónimo. | Intentando acceder a un perfil de usuario |
+| RNF-04 | Rendimiento | La página de inicio con los posts carga en menos de cinco segundos. | Cronometrando la página al abrirla en varios dispositivos |
+| RNF-05 | Compatibilidad | La página carga correctamente en distintos navegadores web. | Probando la página en diferentes navegadores. |
